@@ -124,4 +124,6 @@ Follow these steps to run the project locally.
 ## 🤝 Contact
 **Name:** [Bhukya Ram Ganesh]
 **Email:** [bhukyaramganesh7897@gmail.com]
-**Project Link:** [https://github.com/your-username/AI-Trading-System](https://github.com/your-username/AI-Trading-System)
+
+**Name:** [N Rohith Reddy]
+**Email:** [rohithreddyn2005@gmail.com]
